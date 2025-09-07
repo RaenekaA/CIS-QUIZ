@@ -1,0 +1,23 @@
+[
+   {
+      "﻿QUESTIONS": "What are the CIS controls used for?",
+      "ANSWER A": "Audits",
+      "ANSWER B ": "Best pratices",
+      "ANSWER C ": "Hacking ",
+      "ANSWER D": "Tracking Assets"
+   },
+   {
+      "﻿QUESTIONS": "What does CIS stand for?",
+      "ANSWER A": "Center for Information Security ",
+      "ANSWER B ": "Center for Internet Security",
+      "ANSWER C ": "Centers for Intellectual Security ",
+      "ANSWER D": "Centers for Internet Safety"
+   },
+   {
+      "﻿QUESTIONS": "During which control would an asset directory be completed?",
+      "ANSWER A": 8,
+      "ANSWER B ": 1,
+      "ANSWER C ": 5,
+      "ANSWER D": 6
+   }
+]
